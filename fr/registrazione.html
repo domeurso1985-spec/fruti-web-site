@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Inscription nouveau client — früTI & verdüra Sagl</title>
+<meta name="description" content="Inscrivez-vous comme nouveau client früTI & verdüra Sagl pour commencer à nous envoyer vos commandes de fruits et légumes frais découpés sur mesure.">
+<link rel="icon" type="image/png" href="../assets/favicon-32.png">
+<link rel="apple-touch-icon" href="../assets/favicon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600&family=Caveat:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container">
+    <a href="index.html" class="brand">
+      <img src="../assets/logo.png" alt="früTI & verdüra Sagl">
+      <span>früTI &amp; verdüra</span>
+    </a>
+    <nav class="nav-links">
+      <a href="index.html">Accueil</a>
+      <a href="chi-siamo.html">Qui sommes-nous</a>
+      <a href="prodotti-frutta.html">Fruits</a>
+      <a href="prodotti-verdura.html">Légumes</a>
+      <a href="taglio-4-gamma.html">Découpe IVe gamme</a>
+      <a href="storia.html">Histoire</a>
+      <a href="dove-siamo.html">Où nous trouver</a>
+      <div class="lang-switch">
+        <button class="lang-toggle" type="button">🌐 FR <span class="caret">▾</span></button>
+        <div class="lang-menu">
+          <a href="../registrazione.html">🇮🇹 Italiano</a>
+          <a href="../de/registrazione.html">🇩🇪 Deutsch</a>
+          <a href="registrazione.html" class="active">🇫🇷 Français</a>
+          <a href="../en/registrazione.html">🇬🇧 English</a>
+        </div>
+      </div>
+    </nav>
+    <div class="header-actions">
+      <a href="registrazione.html" class="btn btn--primary">S'inscrire</a>
+      <button class="nav-toggle" aria-label="Ouvrir le menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<section class="page-hero">
+  <div class="container">
+    <div class="breadcrumbs reveal"><a href="index.html">Accueil</a> / Inscription nouveau client</div>
+    <span class="eyebrow reveal">📝 nouveau client</span>
+    <h1 class="reveal">Inscrivez-vous et commencez à commander.</h1>
+    <p class="lead reveal">Remplissez le formulaire pour créer votre profil client : nous vérifierons les données et vous recontacterons pour activer les commandes.</p>
+  </div>
+</section>
+
+<section class="section" style="padding-top:10px;">
+  <div class="container" style="max-width:840px;">
+
+    <div class="form-note reveal">
+      <span>ℹ️</span>
+      <span>Tous les champs marqués d'un <strong style="color:var(--red)">*</strong> sont obligatoires. Vos données seront utilisées uniquement pour gérer l'inscription et les commandes.</span>
+    </div>
+
+    <div class="form-card reveal">
+      <form id="registrazione-form" novalidate>
+        <div class="form-grid">
+          <div class="field full">
+            <label>Raison sociale / Nom et prénom <span class="req">*</span></label>
+            <input type="text" name="ragione_sociale" required placeholder="Ex. Restaurant Da Mario">
+          </div>
+
+          <div class="field">
+            <label>Type d'activité <span class="req">*</span></label>
+            <select name="tipo_attivita" required>
+              <option value="" disabled selected>Sélectionnez...</option>
+              <option value="ristorante">Restaurant</option>
+              <option value="bar">Bar / Café</option>
+              <option value="hotel">Hôtel</option>
+              <option value="mensa">Cantine d'entreprise / scolaire</option>
+              <option value="negozio">Commerce / grande distribution</option>
+              <option value="privato">Particulier</option>
+              <option value="altro">Autre</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>Numéro TVA / N° IDE</label>
+            <input type="text" name="piva" placeholder="CHE-000.000.000 (si applicable)">
+          </div>
+
+          <div class="field">
+            <label>Nom du référent <span class="req">*</span></label>
+            <input type="text" name="referente" required placeholder="Nom et prénom">
+          </div>
+          <div class="field">
+            <label>Téléphone <span class="req">*</span></label>
+            <input type="tel" name="telefono" required placeholder="+41 79 000 00 00">
+          </div>
+
+          <div class="field">
+            <label>Email <span class="req">*</span></label>
+            <input type="email" name="email" required placeholder="nom@entreprise.ch">
+          </div>
+          <div class="field">
+            <label>NPA et ville <span class="req">*</span></label>
+            <input type="text" name="citta" required placeholder="Ex. 6900 Lugano">
+          </div>
+
+          <div class="field full">
+            <label>Adresse de livraison <span class="req">*</span></label>
+            <input type="text" name="indirizzo" required placeholder="Rue, numéro">
+          </div>
+
+          <div class="field full">
+            <label>Besoins de découpe / notes complémentaires</label>
+            <textarea name="note" placeholder="Ex. format de découpe préféré, grammage, fréquence de livraison souhaitée..."></textarea>
+          </div>
+
+          <div class="field full">
+            <label class="checkbox-row">
+              <input type="checkbox" required>
+              <span>J'accepte le traitement de mes données personnelles pour la gestion de l'inscription et des commandes. <span class="req">*</span></span>
+            </label>
+          </div>
+
+          <div class="full">
+            <button type="submit" class="btn btn--primary btn--block">Envoyer la demande d'inscription</button>
+          </div>
+        </div>
+      </form>
+
+      <div class="form-success" id="form-success">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 12.5l4.5 4.5L19.5 6.5"/></svg></div>
+        <h2>Demande envoyée !</h2>
+        <p class="muted" style="margin-top:12px;">Merci pour votre inscription. Notre équipe vérifiera les données et vous contactera prochainement pour activer votre profil client.</p>
+        <a href="index.html" class="btn btn--outline" style="margin-top:24px;">Retour à l'accueil</a>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <img src="../assets/logo.png" alt="früTI & verdüra Sagl">
+        <p>Fruits et légumes frais, sélectionnés et découpés sur mesure. Spécialistes de la IVe gamme pour particuliers et professionnels de la restauration.</p>
+      </div>
+      <div>
+        <h4>Découvrir</h4>
+        <ul>
+          <li><a href="chi-siamo.html">Qui sommes-nous</a></li>
+          <li><a href="storia.html">Histoire</a></li>
+          <li><a href="dove-siamo.html">Où nous trouver</a></li>
+          <li><a href="registrazione.html">Inscription client</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Produits</h4>
+        <ul>
+          <li><a href="prodotti-frutta.html">Produits fruits</a></li>
+          <li><a href="prodotti-verdura.html">Produits légumes</a></li>
+          <li><a href="taglio-4-gamma.html">Découpe sur mesure IVe gamme</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Contact</h4>
+        <ul>
+          <li><span class="foot-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21c-4.5-4.8-7-8.4-7-11.5A7 7 0 0 1 19 9.5C19 12.6 16.5 16.2 12 21Z"/><circle cx="12" cy="9.5" r="2.3"/></svg></span> Via Besso 59, 6900 Lugano, Tessin</li>
+          <li><span class="foot-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="6" width="17" height="12" rx="2"/><path d="M4 7l8 6.5L20 7"/></svg></span> info@fruti-verdura.ch</li>
+          <li><span class="foot-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3.5h3.5l1.3 4-2 1.8a11 11 0 0 0 5.9 5.9l1.8-2 4 1.3V18a1.7 1.7 0 0 1-1.9 1.7A15 15 0 0 1 4.3 5.4 1.7 1.7 0 0 1 6 3.5Z"/></svg></span> [Numéro de téléphone]</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 früTI &amp; verdüra Sagl. Tous droits réservés.</span>
+      <div class="social-row">
+        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="4" width="16" height="16" rx="4.5"/><circle cx="12" cy="12" r="3.7"/><circle cx="16.6" cy="7.4" r="0.7" fill="currentColor" stroke="none"/></svg></a>
+        <a href="#" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor" stroke="none"><path d="M15.5 8.5h2.2V5.2h-2.2c-2.3 0-4 1.6-4 4v1.8H9.3v3.3h2.2V19h3.3v-4.7h2.4l.5-3.3h-2.9V9.3c0-.6.3-.8.7-.8Z"/></svg></a>
+        <a href="mailto:info@fruti-verdura.ch" aria-label="Email"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="6" width="17" height="12" rx="2"/><path d="M4 7l8 6.5L20 7"/></svg></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="../js/script.js"></script>
+</body>
+</html>
